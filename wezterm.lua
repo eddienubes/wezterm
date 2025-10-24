@@ -113,6 +113,12 @@ config.keys = {
       mods = 'CTRL',
     },
   },
+  -- Disable Option + Enter so it passes through to apps like Claude Code
+  {
+    key = 'Enter',
+    mods = 'OPT',
+    action = action.DisableDefaultAssignment,
+  },
 }
 
 return config
